@@ -1,0 +1,442 @@
+{
+  "env": {
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "torch": "2.14.1+cu126",
+    "python": "3.10.11",
+    "eval_embedder": "sentence-transformers/all-mpnet-base-v2",
+    "runs_per_passage": 5,
+    "gpu_free_mb_at_start": 7106.0,
+    "gpu_total_mb": 8187.5
+  },
+  "results": [
+    {
+      "system": "CPG (T5-base)",
+      "passages": [
+        {
+          "passage_id": "cover-letter",
+          "output": "When you apply for a job, your resume is accompanied by formally called 'a cover letter'. As an introduction, it gives more context to your application. Listed here are the various components:\nPurpose\nWriting a cover letter is not limited to introducing oneself to the hiring manager, it also serves as showcasing your skills and experience. It empowers you to present your qualifications, skills, and experiences in a way that your resume may not fully convey.\nAdditionally, it's a chance to showcase your enthusiasm for the position and the organization, along with explaining why you are an appropriate candidate.\nContent\nThe following are frequently included in a cover letter:\n1. Header: Contains the employer's contact information, date, and email address.\n2. Salutation: The hiring manager can receive a personal greeting, usually in the form of e-mail or phone calls.\n3. Introduction: Can you provide a brief description of yourself and the job you are interested in?\n4. Body: The fundamental aspect of your cover letter includes information about your qualifications, experience, and abilities that contribute to your success. The company has the option to ask for your contribution.\n5. Conclusion: Presents your arguments and confirms that you are thrilled with the position. Furthermore, a call to action could be included by offering an interview.\n6. Signature: A respectful closing statement (\u201cSincerely,\u201d \u201cBye,\u201d etc.) You are the individual in question.\nSignificance in the Job Application Process\nAs the first document a hiring manager will read, the cover letter is the foundation of your entire application. It presents an opportunity for you to make a positive impact and stand out from other applicants.\nA cover letter is necessary for certain job positions, and neglecting it could result in rejections.\nIn essence, a cover letter is the most important thing to include in submitting if you want to present yourself and your skills/experiences along with compelling reasons why you are qualified for the role.",
+          "seconds": [
+            2.617627599989646,
+            2.4902777999959653,
+            2.5337417000118876,
+            2.527844100011862,
+            2.469237500001327
+          ],
+          "output_tokens": 1678,
+          "tokens_per_second": 663.8067592823965,
+          "peak_gpu_mb": 829.50634765625,
+          "deterministic": true,
+          "quality": {
+            "semantic_similarity": 0.9197933077812195,
+            "entailment_rate": 0.8421052631578947,
+            "not_entailed": [
+              "Header: Contains the employer's contact information, date, and email address.",
+              "Salutation: The hiring manager can receive a personal greeting, usually in the form of e-mail or phone calls.",
+              "Signature: A respectful closing statement (\u201cSincerely,\u201d \u201cBye,\u201d etc.)"
+            ],
+            "bleu_vs_source": 29.666312903488837,
+            "rougeL_vs_source": 0.4741641337386018,
+            "length_ratio": 0.9756838905775076,
+            "meets_length_requirement": true,
+            "input_words": 329,
+            "output_words": 321
+          }
+        },
+        {
+          "passage_id": "photosynthesis",
+          "output": "The conversion of light into chemical energy is accomplished through photosynthesis in plants, algae, and certain bacteria. Chlorophyll, a green pigment, is found in small structures called chloroplasts, which are the primary site of its development within the leaves.\nThere are two distinct phases involved in the process. The energy from sunlight is absorbed by chlorophyll in light-dependent reactions, which then separates water molecules. Oxygen is released as a secondary energy source, leading to the production of ATP and NADPH. Inside each chloroplast, the thylakoid membranes are stacked like coins and undergo these reactions.\nDuring the second stage of the Calvin cycle, the plant converts carbon dioxide from the air into sugar using ATP and NADPH. By binding carbon dioxide to a five-carbon molecule with an enzyme named RuBisCO, the process continues as it is transformed into glucose and then regenerated, enabling the cycle to proceed. Despite not needing light itself, the Calvin cycle runs during daylight due to its dependence on product of these light reactions.\nMultiple factors restrict the pace of photosynthesis. Until the enzymes can no longer handle the intensity of light, it becomes significant. The quantity of carbon dioxide and temperature are both significant factors, as low or excessive amounts of them can hinder sugar production and high temperatures can impede enzyme activity and close the pores in the leaf.\nThe significance of photosynthesis extends beyond the plant. The majority of the oxygen in the atmosphere is produced by it, which also serves as the foundation for almost every food chain and has stored the energy found in coal, oil, and natural gas for millions of years.",
+          "seconds": [
+            1.7883546999946702,
+            1.8135668999893824,
+            1.8040828999946825,
+            1.8230500999925425,
+            1.7915124999999534
+          ],
+          "output_tokens": 1484,
+          "tokens_per_second": 822.5786076706198,
+          "peak_gpu_mb": 863.22802734375,
+          "deterministic": true,
+          "quality": {
+            "semantic_similarity": 0.9454439878463745,
+            "entailment_rate": 1.0,
+            "not_entailed": [],
+            "bleu_vs_source": 21.235629433551285,
+            "rougeL_vs_source": 0.4448529411764706,
+            "length_ratio": 1.0111940298507462,
+            "meets_length_requirement": true,
+            "input_words": 268,
+            "output_words": 271
+          }
+        },
+        {
+          "passage_id": "remote-work-policy",
+          "output": "Subject: Updated hybrid work policy\nGreetings, everyone.\nA more formal hybrid schedule will be introduced next month. The results of the previous survey have prompted us to maintain the flexibility that people consider important, while also ensuring that teams have regular time together.\nWhat is changing\n1. Core office days: Two designated working days per week will be chosen by every team. The end of this month is the deadline for managers to confirm their team's days.\n2. Meeting-free mornings: Remote working days should not involve holding internal meetings before 11 a.m., freeing up people's schedules for focused work sessions.\n3. Equipment budget: A fixed amount can be claimed by employees for home-office equipment like a chair, monitor or headset once per year. The expenses portal is the designated venue for submitting receipts.\n4. Working hours: The time frame for reaching everyone is set at 11 a.m. to 4 p.mm. People can organize their day as they please, provided that deadlines are completed outside of those hours.\nWhat is not changing\nThis policy does not include reviews of performance, pay and leave entitlements. Those with an approved complete-fledged remote arrangement will keep it, and new requests for one will still be handled on a case-by-case basis by HR.\nA single policy is not suitable for every role. If you face any challenges with the new schedule, such as caring duties or commuting, it is recommended that you speak with your manager or HR. Following a three-month period, we will evaluate the effectiveness of the policy and make any adjustments required.\nThank you for your patience as we work to make this right.\nThank you very much,\nThe People Team",
+          "seconds": [
+            1.730714600009378,
+            1.756896400009282,
+            1.7566293999989284,
+            1.7271540999936406,
+            1.702308299994911
+          ],
+          "output_tokens": 1377,
+          "tokens_per_second": 795.6251134603814,
+          "peak_gpu_mb": 854.23193359375,
+          "deterministic": true,
+          "quality": {
+            "semantic_similarity": 0.9728066921234131,
+            "entailment_rate": 0.9444444444444444,
+            "not_entailed": [
+              "Thank you very much,\nThe People Team"
+            ],
+            "bleu_vs_source": 29.701990793503214,
+            "rougeL_vs_source": 0.5043478260869565,
+            "length_ratio": 1.0,
+            "meets_length_requirement": true,
+            "input_words": 279,
+            "output_words": 279
+          }
+        },
+        {
+          "passage_id": "printing-press",
+          "output": "A printing system was created by Johannes Gutenberg, a goldsmith from Mainz in Germany circa 1440, which revolutionized the dissemination of knowledge throughout Europe. The use of woodblock printing in East Asia for centuries and the invention of movable type made of ceramic and metal in China and Korea were not new developments in printmaking. A comprehensive system was developed by Gutenberg, which made printing affordable and speedy in Europe.\nA number of innovations were integrated into his system. He constructed a hand-operated mold that could quickly cast identical metal letters using melted lead, tin, and antimony alloy that hardened rapidly after at melting temperatures. An oil-based ink that was more durable and lubricated than the water-backed inked ones used for woodblocks was developed by him. He adapted the screw press that had been previously employed in the production of wine and olive oil to ensure equal pressure between paper and inked paper.\nThe Gutenberg Bible, which was produced in his workshop circa 1455, is his most famous work. The number of copies printed, whether on paper or vellum, is estimated to be around 180 and is now under fifty.\nIt had a massive impact thanks to the new technology. Over 200 European cities had printing presses in operation within fifty years, resulting in the production of millions of books. The decrease in book prices led to the dissemination of literacy beyond the financial elites. It was possible to exchange identical versions of texts among scholars, which facilitated the comparison, correction, and expansion of each other's work. The Protestant Reformation was largely driven by printed pamphlets, which allowed ideas to spread beyond the boundaries of government.\nThe significance of the printing press during its time is a matter of debate among historians, but it remains unclear to what extent it was truly gifted by Gutenberg.",
+          "seconds": [
+            1.9217807999957586,
+            2.0253586000035284,
+            2.004303699999582,
+            1.9550770000059856,
+            1.9352859999926295
+          ],
+          "output_tokens": 1670,
+          "tokens_per_second": 854.1863057029914,
+          "peak_gpu_mb": 880.3681640625,
+          "deterministic": true,
+          "quality": {
+            "semantic_similarity": 0.9811996817588806,
+            "entailment_rate": 0.9333333333333333,
+            "not_entailed": [
+              "An oil-based ink that was more durable and lubricated than the water-backed inked ones used for woodblocks was developed by him."
+            ],
+            "bleu_vs_source": 14.349921892912217,
+            "rougeL_vs_source": 0.4165289256198347,
+            "length_ratio": 1.0517241379310345,
+            "meets_length_requirement": true,
+            "input_words": 290,
+            "output_words": 305
+          }
+        },
+        {
+          "passage_id": "release-notes",
+          "output": "Version 3.2 release notes\nOver the past two months, users have reported improvements to the release, including faster synchronization, improved offline support, and several bug fixes.\nNew features\n- Offline mode: It is now possible to create and edit notes without an internet connection. Your device stores changes and syncs with them automatically upon reconnecting. If two devices are used to edit the same note, both versions will be preserved and you will have to choose which one to keep.\n- Shared folders: Sharing folders via email is now possible for others. The folder settings allow for the provision of view-only or edit access to each user, as well as their permanent removal at any time.\n- Keyboard shortcuts: Among the new features are keyboard shortcuts, which enable users to create notes, search for items or switch folders. Please refer to the Help section for a comprehensive list.\nImprovements\n- By utilizing only the modified portions of each note, account speeds up to three times faster than those with multiple notes due to uploading sync speed.\n- When you type and enter the desired matches into attachments, like PDF files, search results are displayed.\n- Large images are more likely to be crash-prone on older phones due to the app's reduced memory usage when it is open.\nFixes\n- Overcome the problem of reminders triggering twice upon restarting the device.\n- Corrected an issue where the cursor would automatically move to the end of a note when typing.\n- Notes created shortly after midnight were displaying incorrect dates.\nKnown issues\nIt is not possible to open attachments that are over 100 MB in size while offline. The next release will likely remove this limitation.\nI am grateful for the constructive criticism and suggestions from those who provided feedback. Please don't hesitate to give us feedback via the in-app form.",
+          "seconds": [
+            1.835687600003439,
+            1.8089992000022903,
+            1.8323989999917103,
+            1.9569769999943674,
+            1.916762299995753
+          ],
+          "output_tokens": 1486,
+          "tokens_per_second": 809.5059311819812,
+          "peak_gpu_mb": 832.4130859375,
+          "deterministic": true,
+          "quality": {
+            "semantic_similarity": 0.9824475646018982,
+            "entailment_rate": 0.9444444444444444,
+            "not_entailed": [
+              "- Large images are more likely to be crash-prone on older phones due to the app's reduced memory usage when it is open."
+            ],
+            "bleu_vs_source": 20.22461068957583,
+            "rougeL_vs_source": 0.42857142857142855,
+            "length_ratio": 1.0729166666666667,
+            "meets_length_requirement": true,
+            "input_words": 288,
+            "output_words": 309
+          }
+        }
+      ]
+    },
+    {
+      "system": "LLM (Qwen2.5-1.5B-Instruct)",
+      "passages": [
+        {
+          "passage_id": "cover-letter",
+          "output": "A cover letter is a formal document that accompanies your resume when you apply for a job. It serves as an introduction and provides additional context for your application. Here's a breakdown of its various aspects:\n\n**Purpose**\nThe primary purpose of a cover letter is to introduce yourself to the hiring manager and to provide context for your resume. It allows you to elaborate on your qualifications, skills, and experiences in a way that your resume may not fully capture. Additionally, it's an opportunity to express your enthusiasm for the role and the company, and to explain why you would be a good fit.\n\n**Content**\nA typical cover letter includes the following sections:\n- **Header**: Includes your contact information, the date, and the employer\u2019s contact information.\n- **Salutation**: A greeting to the hiring manager, preferably personalized with their name.\n- **Introduction**: Briefly introduces who you are and the position you're applying for.\n- **Body**: This is the core of your cover letter where you discuss your qualifications, experiences, and skills that make you suitable for the job. You can also mention how you can contribute to the company.\n- **Conclusion**: Summarizes your points and reiterates your enthusiasm for the role. You can also include a call to action, like asking for an interview.\n- **Signature**: A polite closing (\"Sincerely,\" \"Best regards,\" etc.) followed by your name.\n\n**Significance in the Job Application Process**\nThe cover letter is often the first document that a hiring manager will read, so it sets the tone for your entire application. It provides you with a chance to stand out among other applicants and to make a strong first impression. Some employers specifically require a cover letter, and failing to include one could result in your application being disregarded. In summary, a cover letter is an essential component of a job application that serves to introduce you, elaborate on your qualifications, and make a compelling case for why you should be considered for the position.",
+          "seconds": [
+            9.088584099998116,
+            9.028177500003949,
+            8.824802499992074,
+            8.381134099996416,
+            8.969008200001554
+          ],
+          "output_tokens": 400,
+          "tokens_per_second": 44.598019210187665,
+          "peak_gpu_mb": 3087.1005859375,
+          "deterministic": true,
+          "quality": {
+            "semantic_similarity": 0.9912386536598206,
+            "entailment_rate": 0.9444444444444444,
+            "not_entailed": [
+              "**Content**\nA typical cover letter includes the following sections:\n- **Header**: Includes your contact information, the date, and the employer\u2019s contact information."
+            ],
+            "bleu_vs_source": 79.96532682254453,
+            "rougeL_vs_source": 0.9878787878787878,
+            "length_ratio": 1.0,
+            "meets_length_requirement": true,
+            "input_words": 329,
+            "output_words": 329
+          }
+        },
+        {
+          "passage_id": "photosynthesis",
+          "output": "Photosynthesis is the method by which plants, algae, and certain bacteria convert light into chemical energy. This process primarily occurs in the leaves, where chloroplasts, containing the green pigment chlorophyll, carry out the conversion. \n\nPhotosynthesis consists of two interconnected stages. In the light-dependent reactions, chlorophyll absorbs sunlight and uses this energy to split water molecules. This process generates oxygen as a byproduct and produces two energy carriers, ATP and NADPH. These reactions take place within the thylakoid membranes, which are arranged like stacks of coins inside each chloroplast.\n\nThe second stage, known as the Calvin cycle, utilizes ATP and NADPH to capture carbon dioxide from the air and transform it into sugar. An enzyme called RuBisCO attaches carbon dioxide to a five-carbon molecule, followed by a series of additional steps that convert the result into glucose. The Calvin cycle does not require direct light; however, it relies on the products generated during the light-dependent reactions, allowing it to function throughout the day.\n\nSeveral factors influence the efficiency of photosynthesis. Light intensity affects the rate of reactions up to a certain point, after which the enzymes involved cannot sustain the process. Carbon dioxide concentration and temperature also play crucial roles: insufficient carbon dioxide slows down sugar production, whereas excessively high temperatures can damage enzymes and restrict gas exchange through the leaf's pores.",
+          "seconds": [
+            6.566505800001323,
+            6.498727099999087,
+            6.134115799999563,
+            6.398949299997184,
+            6.68568320000486
+          ],
+          "output_tokens": 278,
+          "tokens_per_second": 42.777607941105735,
+          "peak_gpu_mb": 3080.31005859375,
+          "deterministic": true,
+          "quality": {
+            "semantic_similarity": 0.9581692218780518,
+            "entailment_rate": 1.0,
+            "not_entailed": [],
+            "bleu_vs_source": 38.92354972866022,
+            "rougeL_vs_source": 0.625,
+            "length_ratio": 0.8246268656716418,
+            "meets_length_requirement": true,
+            "input_words": 268,
+            "output_words": 221
+          }
+        },
+        {
+          "passage_id": "remote-work-policy",
+          "output": "Subject: Revised Hybrid Work Guidelines\n\nDear Colleagues,\n\nEffective immediately, our organization is implementing a more structured hybrid work model. Following the insights gathered from the recent survey, we aim to balance the desire for flexibility with the necessity for regular team interactions.\n\nWhat is Changing\n1. Fixed Office Days: Each team will select two specific days per week to be present in the office. Managers are required to confirm these days by the end of this month.\n2. Morning Meetings: No internal meetings should be scheduled before 11 a.m. on remote days, allowing ample time for focused work.\n3. Equipment Budget: Employees may apply for a fixed amount annually towards home-office equipment, such as a chair, monitor, or headset. Receipts must be submitted via the expenses portal.\n4. Working Hours: All employees should be available between 11 a.m. and 4 p.m. local time. Outside these hours, individuals are free to manage their schedules as needed, provided deadlines are met.\n\nWhat is Not Changing\nSalaries, leave entitlements, and performance evaluations remain unchanged. Employees currently approved for full remote work arrangements will continue to follow that policy, and new requests will be evaluated individually through Human Resources.\n\nWe acknowledge that a single policy may not accommodate all roles effectively. If the new schedule presents practical challenges, such as caregiving responsibilities or long commutes, please communicate directly with your manager or contact Human Resources for assistance. We will reassess the policy's effectiveness after three months and make adjustments based on our findings.\n\nThank you for your understanding during this transition.",
+          "seconds": [
+            7.194172000003164,
+            6.930735800007824,
+            6.855127600007108,
+            6.773567500000354,
+            6.865958399997908
+          ],
+          "output_tokens": 320,
+          "tokens_per_second": 46.60674903012776,
+          "peak_gpu_mb": 3080.94287109375,
+          "deterministic": true,
+          "quality": {
+            "semantic_similarity": 0.9178293347358704,
+            "entailment_rate": 1.0,
+            "not_entailed": [],
+            "bleu_vs_source": 32.75540228014054,
+            "rougeL_vs_source": 0.5850091407678245,
+            "length_ratio": 0.921146953405018,
+            "meets_length_requirement": true,
+            "input_words": 279,
+            "output_words": 257
+          }
+        },
+        {
+          "passage_id": "printing-press",
+          "output": "In 1440, Johannes Gutenberg, a goldsmith from Mainz, Germany, revolutionized the dissemination of knowledge by inventing a printing system that significantly accelerated and reduced the cost of producing books. This innovation was not entirely novel; woodblock printing had been practiced in East Asia for centuries, and movable type, initially made of ceramic, later evolved into metal types. Gutenberg's contribution was a comprehensive approach that made printing both efficient and accessible within European contexts.\n\nGutenberg's system incorporated multiple advancements. He crafted a handheld mold capable of casting numerous identical metal letters swiftly, utilizing an alloy of lead, tin, and antimony, which melted at a lower temperature and hardened rapidly. Additionally, he devised an oil-based ink that adhered better to metal type compared to water-based inks used for woodblocks. Furthermore, he adapted the screw press, originally used for winemaking and olive oil production, to ensure even pressing of paper against the inked metal type.\n\nThe most renowned output of Gutenberg's workshop was the Gutenberg Bible, completed around 1455. Approximately 180 copies were printed, including both paper and vellum versions, with fewer than fifty surviving today.\n\nThe impact of this new technology was profound. Within just fifty years, printing presses were operational in over two hundred European cities, leading to the production of millions of books. The affordability of books facilitated increased literacy among non-clergy and the wealthy, enabling scholars to share identical texts, facilitating comparison, correction, and collaborative research. Printed pamphlets also played a crucial role in the Protestant Reformation, enabling ideas to spread more rapidly than authorities could suppress them.\n\nWhile historians continue to debate the precise contributions of Gutenberg, there is little doubt that the printing press was one of the most significant inventions of its era.",
+          "seconds": [
+            7.60891910000646,
+            7.70865010000125,
+            7.573976800005767,
+            7.716900700004771,
+            8.04380550001224
+          ],
+          "output_tokens": 364,
+          "tokens_per_second": 47.2196811734834,
+          "peak_gpu_mb": 3082.90869140625,
+          "deterministic": true,
+          "quality": {
+            "semantic_similarity": 0.9856097102165222,
+            "entailment_rate": 0.9285714285714286,
+            "not_entailed": [
+              "In 1440, Johannes Gutenberg, a goldsmith from Mainz, Germany, revolutionized the dissemination of knowledge by inventing a printing system that significantly accelerated and reduced the cost of producing books."
+            ],
+            "bleu_vs_source": 32.196940236540506,
+            "rougeL_vs_source": 0.6044142614601018,
+            "length_ratio": 0.9896551724137931,
+            "meets_length_requirement": true,
+            "input_words": 290,
+            "output_words": 287
+          }
+        },
+        {
+          "passage_id": "release-notes",
+          "output": "### Paraphrased Passage:\n\nThe version 3.2 release includes enhancements focused on improved synchronization speed, enhanced offline functionality, and numerous bug fixes reported by users over the past two months. Key new features introduced in this update include:\n\n- **Offline Mode:** Users can now create and edit notes without needing an internet connection. Changes made locally are saved and automatically synced upon reconnection. In cases where multiple users modify the same note simultaneously, both versions are preserved, and users are prompted to choose which version to retain.\n  \n- **Shared Folders:** Users can share folders with others via email. Each recipient has the option to either view or edit the contents, and access can be revoked at any time from the folder settings.\n  \n- **Keyboard Shortcuts:** Common tasks such as note creation, searching, and folder navigation now feature intuitive keyboard shortcuts. Detailed instructions are provided under the \"Help\" section.\n\nAdditionally, several improvements were implemented:\n\n- **Faster Sync:** For accounts with numerous notes, the sync process is now significantly faster. Only the modified portions of each note are uploaded, rather than the entire note itself.\n  \n- **Enhanced Search Functionality:** Search results are now displayed as users type, including matches within documents like PDFs.\n  \n- **Memory Efficiency:** When viewing large images, the application consumes less memory, potentially reducing crashes on older devices.\n\nSeveral bugs were addressed:\n\n- **Reminders:** An issue was resolved where reminders might trigger twice after a device reboot.\n- **Cursor Movement:** A bug was corrected that caused the cursor to jump to the end of a note when typing rapidly.\n- **Incorrect Dates:** Fixes were applied to ensure correct dates are displayed for notes created close to midnight.\n\nLastly, there are known limitations:\n\n- **Large Attachments:** Uploading attachments exceeding 100 MB remains restricted in offline mode. This limitation is expected to be removed in the upcoming release.",
+          "seconds": [
+            8.220177199997124,
+            8.464607799993246,
+            8.868823000011616,
+            8.965086600001086,
+            8.644196499997634
+          ],
+          "output_tokens": 388,
+          "tokens_per_second": 44.88560619834431,
+          "peak_gpu_mb": 3080.7060546875,
+          "deterministic": true,
+          "quality": {
+            "semantic_similarity": 0.8884252309799194,
+            "entailment_rate": 0.7647058823529411,
+            "not_entailed": [
+              "Key new features introduced in this update include:\n\n- **Offline Mode:** Users can now create and edit notes without needing an internet connection.",
+              "- **Keyboard Shortcuts:** Common tasks such as note creation, searching, and folder navigation now feature intuitive keyboard shortcuts.",
+              "Detailed instructions are provided under the \"Help\" section.",
+              "Additionally, several improvements were implemented:\n\n- **Faster Sync:** For accounts with numerous notes, the sync process is now significantly faster."
+            ],
+            "bleu_vs_source": 17.381344143543625,
+            "rougeL_vs_source": 0.5259515570934257,
+            "length_ratio": 1.0625,
+            "meets_length_requirement": true,
+            "input_words": 288,
+            "output_words": 306
+          }
+        }
+      ]
+    },
+    {
+      "system": "LLM (Qwen2.5-3B-Instruct)",
+      "passages": [
+        {
+          "passage_id": "cover-letter",
+          "output": "A cover letter is a formal document that goes alongside your resume when you apply for a job. Its main function is to introduce you to the hiring manager and to give more details about your application. It enables you to expand upon your qualifications, skills, and experiences, which might not be fully detailed in your resume. Additionally, it offers an opportunity to express your excitement about the role and the company, along with explaining why you would be a good match.\n\nThe content of a cover letter typically comprises several parts:\n- **Header**: This section includes your contact information, the current date, and the employer's contact details.\n- **Salutation**: A greeting to the hiring manager, ideally personalized with their name.\n- **Introduction**: A brief statement introducing yourself and the job position you're applying for.\n- **Body**: This is the heart of your cover letter where you discuss your qualifications, experiences, and skills that make you suitable for the job. You can also highlight how you can contribute to the company.\n- **Conclusion**: A summary of your points and a reaffirmation of your enthusiasm for the role. You might also include a call to action, such as requesting an interview.\n- **Signature**: A polite closing (\"Sincerely,\" \"Best regards,\" etc.), followed by your name.\n\nThroughout the job application process, the cover letter often serves as the initial document a hiring manager will review, setting the tone for your entire application. It gives you the chance to distinguish yourself from other candidates and to make a strong first impression. Some employers even mandate a cover letter, and omitting one could lead to your application being overlooked.\n\nIn essence, a cover letter is a crucial part of a job application that helps introduce you, expands on your qualifications, and persuades the hiring manager that you are the ideal candidate for the position.",
+          "seconds": [
+            33.1928254999948,
+            33.37350519999745,
+            33.34638209998957,
+            33.50764809999964,
+            33.68552990000171
+          ],
+          "output_tokens": 369,
+          "tokens_per_second": 11.05667498180647,
+          "peak_gpu_mb": 6049.51611328125,
+          "deterministic": true,
+          "quality": {
+            "semantic_similarity": 0.9944392442703247,
+            "entailment_rate": 0.8823529411764706,
+            "not_entailed": [
+              "The content of a cover letter typically comprises several parts:\n- **Header**: This section includes your contact information, the current date, and the employer's contact details.",
+              "In essence, a cover letter is a crucial part of a job application that helps introduce you, expands on your qualifications, and persuades the hiring manager that you are the ideal candidate for the position."
+            ],
+            "bleu_vs_source": 41.88312756899233,
+            "rougeL_vs_source": 0.6865203761755486,
+            "length_ratio": 0.939209726443769,
+            "meets_length_requirement": true,
+            "input_words": 329,
+            "output_words": 309
+          }
+        },
+        {
+          "passage_id": "photosynthesis",
+          "output": "Photosynthesis is a vital process utilized by plants, algae, and certain bacteria to transform light energy into chemical energy. This process primarily occurs within the leaves, specifically within specialized cellular components known as chloroplasts, which house the green pigment chlorophyll.\n\nPhotosynthesis comprises two interconnected stages. During the light-dependent reactions, chlorophyll captures sunlight and employs this energy to break down water molecules. As a result, oxygen is released as a byproduct, while ATP (adenosine triphosphate) and NADPH (nicotinamide adenine dinucleotide phosphate) are produced. These reactions take place in the thylakoid membranes, which are arranged like stacks of coins within each chloroplast.\n\nThe second stage, referred to as the Calvin cycle, involves the plant utilizing ATP and NADPH to absorb carbon dioxide from the atmosphere and convert it into sugar. An enzyme called RuBisCO binds carbon dioxide to a five-carbon molecule, and subsequent biochemical processes transform this into glucose. Additionally, these processes regenerate the initial five-carbon molecule, enabling the cycle to continue. Crucially, the Calvin cycle operates independently of direct light exposure; however, it relies on the outputs generated by the light-dependent reactions, thus it functions throughout daylight hours.\n\nSeveral factors influence the rate at which photosynthesis can occur. Light intensity remains a significant factor until a certain threshold is reached, beyond which the efficiency of the enzymes begins to decline. Carbon dioxide concentration and temperature also impact the process: insufficient carbon dioxide hinders sugar production, whereas excessively high temperatures can damage enzymes and restrict the leaf's ability to exchange gases.",
+          "seconds": [
+            30.044579199995496,
+            36.620445499997004,
+            43.882929299987154,
+            29.99871320000966,
+            29.79828480001015
+          ],
+          "output_tokens": 327,
+          "tokens_per_second": 10.883826923428803,
+          "peak_gpu_mb": 6040.826171875,
+          "deterministic": true,
+          "quality": {
+            "semantic_similarity": 0.94077467918396,
+            "entailment_rate": 1.0,
+            "not_entailed": [],
+            "bleu_vs_source": 24.03422137895022,
+            "rougeL_vs_source": 0.4990476190476191,
+            "length_ratio": 0.9291044776119403,
+            "meets_length_requirement": true,
+            "input_words": 268,
+            "output_words": 249
+          }
+        },
+        {
+          "passage_id": "remote-work-policy",
+          "output": "Subject: Updated Hybrid Work Policy\n\nHello everyone,\n\nFrom next month, our organization will adopt a more organized hybrid schedule. This change is based on feedback gathered from the recent survey, aiming to maintain the flexibility that employees appreciate while ensuring that teams have sufficient face-to-face interaction.\n\nChanges to the Schedule\n1. Fixed Office Days: Each team will select two specific days each week to convene in the office. By the end of this month, managers need to finalize these days for their respective teams.\n2. Meeting-Free Mornings: On remote days, no internal meetings should be scheduled before 11 a.m., allowing individuals to focus on their tasks during this period.\n3. Equipment Budget: Employees can claim a predetermined sum annually for home-office equipment such as a chair, monitor, or headset. Receipts must be submitted via the expense portal.\n4. Working Hours: All staff members should remain available between 11 a.m. and 4 p.m. local time. Outside these hours, employees are free to manage their schedules as they see fit, provided that deadlines are met.\n\nWhat Remains Unchanged\nSalaries, leave entitlements, and performance reviews will not be impacted by this policy. Individuals who currently have an approved fully remote arrangement will continue to do so, and new requests for remote work will be evaluated individually by HR.\n\nWe recognize that a uniform policy may not be suitable for every position. If the new schedule presents significant challenges, such as due to caregiving responsibilities or lengthy commutes, please discuss these issues with your manager or contact HR directly. After three months, we will reassess the effectiveness of the policy and make necessary adjustments based on our findings.\n\nThank you for your understanding as we work towards implementing this revised approach.\n\nBest regards,\nThe People Team",
+          "seconds": [
+            32.64367979999224,
+            32.73141640001268,
+            32.70221790000505,
+            32.63465249999717,
+            32.59112299999106
+          ],
+          "output_tokens": 361,
+          "tokens_per_second": 11.058802261627557,
+          "peak_gpu_mb": 6041.677734375,
+          "deterministic": true,
+          "quality": {
+            "semantic_similarity": 0.9658942818641663,
+            "entailment_rate": 1.0,
+            "not_entailed": [],
+            "bleu_vs_source": 31.068310027066296,
+            "rougeL_vs_source": 0.5753424657534246,
+            "length_ratio": 1.0465949820788532,
+            "meets_length_requirement": true,
+            "input_words": 279,
+            "output_words": 292
+          }
+        },
+        {
+          "passage_id": "printing-press",
+          "output": "Around 1440, Johannes Gutenberg, a goldsmith from the German city of Mainz, introduced a printing system that revolutionized the dissemination of knowledge across Europe. While printing techniques existed before Gutenberg, such as woodblock printing in East Asia and movable type in China and Korea, his innovation was a comprehensive system that made printing both rapid and cost-effective within a European context.\n\nGutenberg's contributions included multiple advancements. He crafted a portable mold capable of casting numerous identical metal letters swiftly, utilizing an alloy of lead, tin, and antimony that melted at a low temperature and hardened quickly. This allowed for the efficient production of type. Additionally, he formulated an oil-based ink that adhered better to metal type compared to the water-based inks used for woodblock printing. Furthermore, he modified the screw press, commonly employed for wine and olive oil production, to apply even pressure to the paper, ensuring consistent coverage with the inked type.\n\nOne of the most famous outcomes of his workshop was the Gutenberg Bible, completed around 1455. Approximately 180 copies were produced, some on paper and others on vellum, with fewer than fifty surviving today.\n\nThe impact of this new technology was profound. Within fifty years, printing presses were operational in over two hundred European cities, and millions of books had been printed. As a result, books became more affordable, contributing to broader literacy among non-clerical and non-wealthy individuals. Scholars could access identical copies of texts, facilitating collaboration, correction, and further development of ideas. Printed pamphlets also played a significant role during the Protestant Reformation, enabling the rapid spread of ideas before authorities could suppress them.\n\nDespite ongoing debates about Gutenberg's exact contributions, historians universally agree that the printing press was one of the most crucial inventions of its era.",
+          "seconds": [
+            34.03902670000389,
+            33.42055500000424,
+            33.50024750000739,
+            33.45954869998968,
+            33.78986059999443
+          ],
+          "output_tokens": 369,
+          "tokens_per_second": 11.014843994806862,
+          "peak_gpu_mb": 6043.703125,
+          "deterministic": true,
+          "quality": {
+            "semantic_similarity": 0.9900461435317993,
+            "entailment_rate": 0.9333333333333333,
+            "not_entailed": [
+              "This allowed for the efficient production of type."
+            ],
+            "bleu_vs_source": 34.4933360948106,
+            "rougeL_vs_source": 0.5983193277310924,
+            "length_ratio": 1.006896551724138,
+            "meets_length_requirement": true,
+            "input_words": 290,
+            "output_words": 292
+          }
+        },
+        {
+          "passage_id": "release-notes",
+          "output": "Version 3.2 release notes\n\nThis update emphasizes enhancements in syncing speed, improved offline functionality, and numerous bug fixes based on user feedback received over the past two months.\n\nNew features\n- Offline Mode: Users can now create and modify notes independently of an internet connection. Any changes made are saved locally and synchronized automatically upon reconnection. In cases where the same note has been edited on multiple devices, both versions are retained, and the user is prompted to choose which version to retain.\n- Shared Folders: Users can now share folders via email, granting different levels of access\u2014view-only or edit\u2014to others. Access permissions can be adjusted or revoked at any time from the folder's settings page.\n- Keyboard Shortcuts: Essential functions like creating a new note, performing searches, and navigating between folders now feature dedicated keyboard shortcuts. A comprehensive list of these shortcuts is accessible within the Help section.\n\nImprovements\n- Sync Performance: For accounts containing numerous notes, the synchronization process has been optimized to upload only the modified portions of each note rather than the entire document. This results in a significant improvement in sync speed, with some users experiencing a threefold increase in efficiency.\n- Enhanced Search Functionality: Search results are now displayed as the user types, and they include relevant matches within attached files such as PDFs.\n- Memory Management: When handling large images, the application consumes less memory, thereby reducing the likelihood of crashes on older devices.\n\nBug Fixes\n- An issue where reminders would trigger twice after the device had been restarted has been resolved.\n- A glitch that caused the cursor to abruptly move to the end of a note during rapid typing has been corrected.\n- Incorrectly displayed dates for notes created shortly after midnight have been addressed.\n\nKnown Issues\n- Files exceeding 100 MB in size cannot currently be accessed in offline mode. We anticipate removing this limitation in our upcoming release.\n\nWe appreciate all the reports of problems and suggestions for enhancement. Please continue to provide feedback through the in-app form.",
+          "seconds": [
+            36.594328599996516,
+            36.578858300010324,
+            36.62213299999712,
+            36.33114449999994,
+            36.28311360000225
+          ],
+          "output_tokens": 403,
+          "tokens_per_second": 11.017293013759433,
+          "peak_gpu_mb": 6041.35888671875,
+          "deterministic": true,
+          "quality": {
+            "semantic_similarity": 0.9259014129638672,
+            "entailment_rate": 1.0,
+            "not_entailed": [],
+            "bleu_vs_source": 18.662365886004228,
+            "rougeL_vs_source": 0.5372168284789643,
+            "length_ratio": 1.1805555555555556,
+            "meets_length_requirement": true,
+            "input_words": 288,
+            "output_words": 340
+          }
+        }
+      ]
+    }
+  ]
+}

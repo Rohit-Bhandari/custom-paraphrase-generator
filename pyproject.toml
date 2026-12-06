@@ -1,0 +1,9 @@
+[project]
+name = "custom-paraphrase-generator"
+version = "1.0.0"
+description = "Structure-aware paraphrase generation with a small T5 model, benchmarked against instruction-tuned LLMs"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

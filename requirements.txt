@@ -1,0 +1,10 @@
+# Install PyTorch for your platform first: https://pytorch.org/get-started/locally/
+torch>=2.3
+transformers>=4.45,<4.56
+sentencepiece
+sentence-transformers>=3.0
+accelerate
+nltk
+sacrebleu
+rouge-score
+pytest
